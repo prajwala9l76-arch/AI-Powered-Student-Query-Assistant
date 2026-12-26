@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # AI-Powered Student Query Assistant Using n8n
 
 ## Project Overview
@@ -64,3 +65,7 @@ Through this project, I gained practical experience in:
 # AI-Powered-Student-Query-Assistant
 An AI-powered Student Query Assistant built using n8n, Google Gemini, Google Sheets, and webhooks. It automates student query processing, generates responses, and stores all queries in Google Sheets. This project demonstrates how AI and workflow automation can simplify communication, reduce manual effort, and improve the student support experience.
 >>>>>>> 14037bdb12ca8f01eac867c6185ee66faa64841a
+=======
+# AI-Powered-Student-Query-Assistant
+An AI-powered Student Query Assistant built using n8n, Google Gemini, Google Sheets, and webhooks. It automates student query processing, generates responses, and stores all queries in Google Sheets. This project demonstrates how AI and workflow automation can simplify communication, reduce manual effort, and improve the student support experience.
+>>>>>>> 5b705cc392f198ad20c755ab14d139479e6aee77
